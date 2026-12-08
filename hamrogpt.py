@@ -2,7 +2,7 @@
 
 BOT_NAME = "HamroGPT"
 
-GREETINGS = frozenset({"hi", "hello", "hey", "yo", "sup"})
+GREETINGS = frozenset({"hi", "hello", "hey", "yo", "sup", "greetings", "howdy", "hiya", "heya", "hi there", "hello there","hii", "hiii", "hiii"})
 NAME_QUERIES = frozenset(
     {"whats your name", "who are you", "what is your name", "your name"}
 )
@@ -34,7 +34,7 @@ def run() -> None:
         try:
             raw = input("You: ")
         except (EOFError, KeyboardInterrupt):
-            print(f"\n{BOT_NAME}: Later, gang — stay great!")
+            print(f"\n{BOT_NAME}: Later, gang stay great!")
             break
 
         user_input = normalize(raw)
@@ -69,7 +69,7 @@ def run() -> None:
             except ValueError:
                 print(f"{BOT_NAME}: Oops! Gotta enter valid numbers, gangy.")
         elif user_input in SUB_TRIGGERS:
-            print(f"{BOT_NAME}: Sure gangy — give me two numbers to subtract.")
+            print(f"{BOT_NAME}: Sure gangy  give me two numbers to subtract.")
             try:
                 num1 = float(input("First number: "))
                 num2 = float(input("Second number: "))
@@ -97,7 +97,7 @@ def run() -> None:
                 print(f"{BOT_NAME}: Oops! Gotta enter valid numbers, gangy.")
         else:
             print(
-                f"{BOT_NAME}: I don't understand that yet — I'm still in baby phase. "
+                f"{BOT_NAME}: I don't understand that yet,  I'm still in baby phase. "
                 "Try 'help' or rephrase?"
             )
 
